@@ -7,7 +7,7 @@ var path = require('path');
 var cookieparser = require('cookie-parser');
 var app = express();
 var mongoose = require('mongoose');
-var userModel = require('./models/user');
+var userModel = require('../../models/user');
 
 const KEY = process.env.KEY;
 const dburi = process.env.DBURI;
